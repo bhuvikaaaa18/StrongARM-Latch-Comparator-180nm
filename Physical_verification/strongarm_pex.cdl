@@ -1,0 +1,191 @@
+************************************************************************
+* auCdl Netlist:
+* 
+* Library Name:  strong_arm_comp
+* Top Cell Name: strong_arm_comp
+* View Name:     av_extracted
+* Netlisted on:  Dec  7 01:20:42 2026
+************************************************************************
+
+*.BIPOLAR
+*.RESI = 2000 
+*.RESVAL
+*.CAPVAL
+*.DIOPERI
+*.DIOAREA
+*.EQUATION
+*.SCALE METER
+*.MEGA
+.PARAM
+
+
+
+************************************************************************
+* Library Name: strong_arm_comp
+* Cell Name:    strong_arm_comp
+* View Name:    av_extracted
+************************************************************************
+
+.SUBCKT strong_arm_comp clk vdd vina vinb vouta voutb vss
+*.PININFO clk:I vdd:I vina:I vinb:I vss:I vouta:O voutb:O
+Cc1 vdd vss 534.6e-18 $[CP]
+Cc2 clk vss 107.5e-18 $[CP]
+Cc3 vina vss 228.1e-18 $[CP]
+Cc4 vinb vss 234.3e-18 $[CP]
+Cc5 vouta vss 609.9e-18 $[CP]
+Cc6 voutb vss 634.8e-18 $[CP]
+Cc7 net24 vss 279.5e-18 $[CP]
+Cc8 net22 vss 617.7e-18 $[CP]
+Cc9 net30 vss 940.4e-18 $[CP]
+Cc10 N0 vss 436e-18 $[CP]
+Cc11 N1 vss 200.8e-18 $[CP]
+Cc12 N2 vss 297.2e-18 $[CP]
+Cc13 N3 vss 179.9e-18 $[CP]
+Cc14 N4 vss 327.9e-18 $[CP]
+Cc15 N5 vss 215.8e-18 $[CP]
+Cc16 N6 vss 626.3e-18 $[CP]
+Cc17 N7 vss 1.028e-15 $[CP]
+Cc18 N8 vss 1.766e-15 $[CP]
+Cc19 N9 vss 534.3e-18 $[CP]
+Cc20 N10 vss 513.9e-18 $[CP]
+Cc21 N11 vss 1.101e-15 $[CP]
+Cc22 N12 vss 1.017e-15 $[CP]
+Cc23 N13 vss 969.7e-18 $[CP]
+Cc24 N14 vss 609.6e-18 $[CP]
+Cc25 N15 vss 542.4e-18 $[CP]
+Cc26 N16 vss 394.4e-18 $[CP]
+Cc27 N17 vss 730e-18 $[CP]
+Cc28 N18 vss 1.23e-15 $[CP]
+Cc29 N19 vss 699.9e-18 $[CP]
+Cc30 N20 vss 239.6e-18 $[CP]
+Cc31 N21 vss 589.5e-18 $[CP]
+Cc32 N22 vss 139.8e-18 $[CP]
+Cc33 N23 vss 318.7e-18 $[CP]
+Cc34 N24 vss 254.6e-18 $[CP]
+Cc35 N25 vss 565e-18 $[CP]
+Cc36 N26 vss 164.2e-18 $[CP]
+Cc37 N27 vss 282.8e-18 $[CP]
+Cc38 N28 vss 492e-18 $[CP]
+Cc39 N29 vss 446e-18 $[CP]
+Cc40 N30 vss 1.418e-15 $[CP]
+Cc41 N31 vss 485e-18 $[CP]
+Cc42 N32 vss 507.1e-18 $[CP]
+Cc43 N33 vss 94.43e-18 $[CP]
+Cc44 N34 vss 267.6e-18 $[CP]
+Cc45 N35 vss 342e-18 $[CP]
+Cc46 N36 vss 295.4e-18 $[CP]
+Cc47 N37 vss 306.4e-18 $[CP]
+Cc48 N38 vss 372.1e-18 $[CP]
+Cc49 N39 vss 261.8e-18 $[CP]
+Cc50 N40 vss 321.7e-18 $[CP]
+Cc51 N41 vss 484.4e-18 $[CP]
+Cc52 N42 vss 469.7e-18 $[CP]
+Cc53 N43 vss 322.1e-18 $[CP]
+Cc54 N44 vss 547e-18 $[CP]
+Cc55 N45 vss 605.1e-18 $[CP]
+Cc56 N46 vss 252.4e-18 $[CP]
+Cc57 N47 vss 1.55e-15 $[CP]
+Cc58 N48 vss 1.482e-15 $[CP]
+Cc59 N49 vss 303.8e-18 $[CP]
+Cc60 N50 vss 1.661e-15 $[CP]
+Cc61 N51 vss 1.305e-15 $[CP]
+Cc62 N52 vss 530.1e-18 $[CP]
+Cc63 N53 vss 1.058e-15 $[CP]
+Cc64 N54 vss 865.1e-18 $[CP]
+Cc65 N55 vss 538.6e-18 $[CP]
+Cc66 N56 vss 143.7e-18 $[CP]
+Cc67 N57 vss 254.2e-18 $[CP]
+Rrf1 clk N20 5.3198 $[RP]
+Rrf2 vina N19 6.1732 $[RP]
+Rrf3 vinb N18 6.2147 $[RP]
+Rrf4 net30 N58 5.7835 $[RP]
+Rrf5 N58 N31 3 $[RP]
+Rrf6 N30 N58 1.75 $[RP]
+Rrf7 N16 N42 5.4063 $[RP]
+Rrf8 N42 N43 668.8e-3 $[RP]
+Rrf9 N43 N40 1.8702 $[RP]
+Rrf10 N42 N59 1.5861 $[RP]
+Rrf11 N59 N17 5.5015 $[RP]
+Rrf12 N43 N39 1.8288 $[RP]
+Rrf13 N28 N59 1.75 $[RP]
+Rrf14 N60 N61 1.9523 $[RP]
+Rrf15 N61 N62 1.8425 $[RP]
+Rrf16 N61 N63 5.3535 $[RP]
+Rrf17 net22 N44 3.475 $[RP]
+Rrf18 N44 N29 2.7358 $[RP]
+Rrf19 N44 N27 2.3828 $[RP]
+Rrf20 net24 N46 2.2825 $[RP]
+Rrf21 N46 N23 2.52 $[RP]
+Rrf22 N46 N12 5.5754 $[RP]
+Rrf23 N34 N11 7.5843 $[RP]
+Rrf25 N64 N51 1.7433 $[RP]
+Rrf26 N51 vdd 1.8666 $[RP]
+Rrf27 vdd N52 978.6e-3 $[RP]
+Rrf28 N52 N53 1.8568 $[RP]
+Rrf29 N53 N65 1.6263 $[RP]
+Rrf30 N65 N41 1.75 $[RP]
+Rrf31 N51 N66 467.2e-3 $[RP]
+Rrf32 N66 N35 1.75 $[RP]
+Rrf33 vdd N67 496.1e-3 $[RP]
+Rrf34 N67 N25 1.75 $[RP]
+Rrf35 N52 N68 472.2e-3 $[RP]
+Rrf36 N68 N38 1.75 $[RP]
+Rrf37 N53 N69 475e-3 $[RP]
+Rrf38 N69 N32 1.75 $[RP]
+Rrf39 N70 N64 1.75 $[RP]
+Rrf40 N21 N64 1.75 $[RP]
+Rrf41 N33 N65 1.75 $[RP]
+Rrf42 N22 N66 1.75 $[RP]
+Rrf43 N71 N67 1.75 $[RP]
+Rrf44 N26 N68 1.75 $[RP]
+Rrf45 N72 N69 1.75 $[RP]
+Rrf46 N73 N74 3.5286 $[RP]
+Rrf47 N74 vss 1.4902 $[RP]
+Rrf48 vss N75 713.3e-3 $[RP]
+Rrf49 N75 N76 6.6039 $[RP]
+Rrf50 N74 N77 2.3291 $[RP]
+Rrf51 N75 N78 297.2e-3 $[RP]
+Rrf52 N78 N79 1.75 $[RP]
+Rrf53 N80 N78 1.75 $[RP]
+Rrf54 vouta N13 3.6818 $[RP]
+Rrf55 voutb N54 4.0715 $[RP]
+Rrf56 N54 N55 1.1493 $[RP]
+Rrf57 N55 N15 1.5578 $[RP]
+Rrf58 N54 N56 281.4e-3 $[RP]
+Rrf59 N56 N24 2.2841 $[RP]
+Rrf60 N55 N57 390.1e-3 $[RP]
+Rrf61 N57 N37 1.8379 $[RP]
+Rrf62 N56 N14 357e-3 $[RP]
+Rrf63 N57 N36 1.8499 $[RP]
+Rrg1 N10 N19 272.963 $[RP]
+Rrg2 N3 N15 45.4395 $[RP]
+Rrg3 N9 N14 316.297 $[RP]
+Rrg4 N6 N17 361.505 $[RP]
+Rrg5 N7 N18 673.82 $[RP]
+Rrg6 N13 N45 208.997 $[RP]
+Rrg7 N45 N16 132.99 $[RP]
+Rrg8 N45 N2 136.533 $[RP]
+Rrg9 N63 N77 372.57 $[RP]
+Rrg10 N0 N47 240.987 $[RP]
+Rrg11 N47 N48 887.805 $[RP]
+Rrg12 N48 N49 113.585 $[RP]
+Rrg13 N49 N50 69.3709 $[RP]
+Rrg14 N50 N20 31.1941 $[RP]
+Rrg15 N47 N1 71.6117 $[RP]
+Rrg16 N48 N4 148.2 $[RP]
+Rrg17 N49 N5 70.8842 $[RP]
+Rrg18 N50 N8 1.18531e3 $[RP]
+Rrg19 N11 N12 576.736 $[RP]
+MPM2 N41 N5 net30 N33 pmos W=2e-6 L=180e-9 M=1
+MPM3 N40 N4 N72 N32 pmos W=2e-6 L=180e-9 M=1
+MPM0 N38 N3 N39 N26 pmos W=2e-6 L=180e-9 M=1
+MPM1 N37 N2 N71 N25 pmos W=2e-6 L=180e-9 M=1
+MPM4 N35 N1 N36 N22 pmos W=2e-6 L=180e-9 M=1
+MPM5 N34 N0 N70 N21 pmos W=2e-6 L=180e-9 M=1
+MNM0 N29 N10 N31 N62 nmos W=2e-6 L=180e-9 M=1
+MNM2 N28 N9 N30 N76 nmos W=2e-6 L=180e-9 M=1
+MNM4 N79 N8 N27 N80 nmos W=2e-6 L=180e-9 M=1
+MNM3 net24 N6 N24 N73 nmos W=2e-6 L=180e-9 M=1
+MNM1 N23 N7 net22 N60 nmos W=2e-6 L=180e-9 M=1
+.ENDS
+
