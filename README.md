@@ -76,8 +76,7 @@ StrongARM-Latch-Comparator-180nm/
 │   ├── schematic.png
 │   ├── symbol.png
 │   ├── layout.png
-│   ├── schematic.scs
-│   └── strong_arm_comp.gds
+│   └── schematic.scs
 │
 ├── Simulation/
 │   ├── testbench.scs
@@ -97,4 +96,4 @@ StrongARM-Latch-Comparator-180nm/
 
 ## Note
 
-The gpdk180 PDK and proprietary Cadence technology files are not included in this repository. Running the design requires access to the corresponding PDK and model files.
+The gpdk180 PDK and proprietary Cadence technology files are not included in this repository. The layout GDS is also not included; it is available on request. Running the design requires access to the corresponding PDK and model files.
